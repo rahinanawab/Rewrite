@@ -1,7 +1,5 @@
 # Rewrite
 
-# AI Knowledge Hub
-
 # 🤖 Read, Listen & Learn with AI
 
 **Discover insightful articles enhanced by AI-powered summaries.**
