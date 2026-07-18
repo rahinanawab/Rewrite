@@ -46,6 +46,10 @@ The platform is ideal for:
 - Learn from both artistic and scientific perspectives
 - Enjoy a simple and intuitive user experience
 
+## 📸 Screenshots
+
+<img width="322" height="320" alt="image" src="https://github.com/user-attachments/assets/89e6eee6-2ff7-40d2-9b1b-90fdd419f572" />
+
 ---
 
 > **"Knowledge is powerful—AI makes it even easier to access." 🤖📚
